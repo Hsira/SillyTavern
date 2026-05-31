@@ -1,0 +1,141 @@
+.social-chat-settings {
+    padding: 15px;
+    border-bottom: 1px solid #444;
+}
+
+.social-chat-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+.social-chat-header h3 {
+    margin: 0;
+    color: #fff;
+    font-size: 16px;
+}
+
+.social-chat-toggle input {
+    display: none;
+}
+
+.social-chat-toggle label {
+    cursor: pointer;
+    font-size: 20px;
+}
+
+.social-chat-toggle .toggleOn,
+.social-chat-toggle .toggleOff {
+    display: none;
+}
+
+.social-chat-toggle input:checked + label .toggleOn {
+    display: inline;
+    color: #4CAF50;
+}
+
+.social-chat-toggle input:not(:checked) + label .toggleOff {
+    display: inline;
+    color: #888;
+}
+
+.social-chat-content {
+    display: none;
+}
+
+.social-chat-settings.enabled .social-chat-content {
+    display: block;
+}
+
+.social-chat-section {
+    margin-bottom: 20px;
+}
+
+.social-chat-section h4 {
+    margin: 0 0 10px 0;
+    color: #aaa;
+    font-size: 13px;
+    font-weight: normal;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.social-chat-field {
+    margin-bottom: 12px;
+}
+
+.social-chat-field label {
+    display: block;
+    margin-bottom: 4px;
+    color: #ccc;
+    font-size: 13px;
+}
+
+.social-chat-field input[type="number"],
+.social-chat-field input[type="text"],
+.social-chat-field textarea,
+.social-chat-field select {
+    width: 100%;
+    padding: 8px;
+    background: #2a2a2a;
+    border: 1px solid #444;
+    border-radius: 4px;
+    color: #fff;
+    font-size: 13px;
+}
+
+.social-chat-field input:focus,
+.social-chat-field textarea:focus,
+.social-chat-field select:focus {
+    outline: none;
+    border-color: #666;
+}
+
+.social-chat-field small {
+    display: block;
+    margin-top: 3px;
+    color: #888;
+    font-size: 11px;
+}
+
+.social-chat-status {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding-top: 10px;
+    border-top: 1px solid #333;
+    color: #ccc;
+    font-size: 13px;
+}
+
+.social-chat-status-text {
+    flex: 1;
+}
+
+.social-chat-status-text.active {
+    color: #4CAF50;
+}
+
+.social-chat-status-text.sending {
+    color: #FFC107;
+}
+
+#social_chat_test {
+    padding: 5px 15px;
+    background: #444;
+    border: none;
+    border-radius: 4px;
+    color: #fff;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+#social_chat_test:hover {
+    background: #555;
+}
+
+#social_chat_test:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}

@@ -1,0 +1,72 @@
+<div id="social-chat-settings" class="social-chat-settings">
+    <div class="social-chat-header">
+        <h3 data-i18n="social_chat_title">社交聊天设置</h3>
+        <div class="social-chat-toggle">
+            <input type="checkbox" id="social_chat_enabled" />
+            <label for="social_chat_enabled">
+                <div class="toggleOn fa-solid fa-toggle-on"></div>
+                <div class="toggleOff fa-solid fa-toggle-off"></div>
+            </label>
+        </div>
+    </div>
+
+    <div class="social-chat-content">
+        <div class="social-chat-section">
+            <h4 data-i18n="social_chat_timing">定时设置</h4>
+            
+            <div class="social-chat-field">
+                <label for="social_chat_interval" data-i18n="social_chat_interval">主动发消息间隔（分钟）</label>
+                <input type="number" id="social_chat_interval" min="1" max="1440" value="5" />
+                <small data-i18n="social_chat_interval_help">AI每多少分钟主动发一条消息（1-1440分钟）</small>
+            </div>
+
+            <div class="social-chat-field">
+                <label for="social_chat_max_messages" data-i18n="social_chat_max_messages">每次发送消息数量</label>
+                <input type="number" id="social_chat_max_messages" min="1" max="10" value="3" />
+                <small data-i18n="social_chat_max_messages_help">一次连续发送的消息条数（1-10条）</small>
+            </div>
+
+            <div class="social-chat-field">
+                <label for="social_chat_delay" data-i18n="social_chat_delay">消息间隔延迟（秒）</label>
+                <input type="number" id="social_chat_delay" min="1" max="30" value="3" />
+                <small data-i18n="social_chat_delay_help">连续消息之间的延迟秒数（1-30秒）</small>
+            </div>
+        </div>
+
+        <div class="social-chat-section">
+            <h4 data-i18n="social_chat_message">消息设置</h4>
+            
+            <div class="social-chat-field">
+                <label for="social_chat_max_length" data-i18n="social_chat_max_length">消息最大长度（字符）</label>
+                <input type="number" id="social_chat_max_length" min="10" max="500" value="100" />
+                <small data-i18n="social_chat_max_length_help">每条消息的最大字符数（10-500）</small>
+            </div>
+
+            <div class="social-chat-field">
+                <label for="social_chat_style" data-i18n="social_chat_style">聊天风格</label>
+                <select id="social_chat_style">
+                    <option value="lively" data-i18n="social_chat_style_lively">活泼俏皮</option>
+                    <option value="gentle" data-i18n="social_chat_style_gentle">温柔体贴</option>
+                    <option value="casual" data-i18n="social_chat_style_casual">轻松随意</option>
+                    <option value="caring" data-i18n="social_chat_style_caring">关心关怀</option>
+                    <option value="curious" data-i18n="social_chat_style_curious">好奇有趣</option>
+                </select>
+                <small data-i18n="social_chat_style_help">决定AI生成消息的整体风格</small>
+            </div>
+        </div>
+
+        <div class="social-chat-section">
+            <h4 data-i18n="social_chat_prompt">生成提示词</h4>
+            <div class="social-chat-field">
+                <textarea id="social_chat_custom_prompt" rows="3" placeholder="可选：自定义提示词..."></textarea>
+                <small data-i18n="social_chat_prompt_help">可选的自定义提示词，会附加在生成指令后面</small>
+            </div>
+        </div>
+
+        <div class="social-chat-status">
+            <span data-i18n="social_chat_status">状态</span>: 
+            <span id="social_chat_status_text" class="social-chat-status-text" data-i18n="social_chat_status_disabled">已禁用</span>
+            <button id="social_chat_test" class="menu_button" data-i18n="social_chat_test">测试发送</button>
+        </div>
+    </div>
+</div>
